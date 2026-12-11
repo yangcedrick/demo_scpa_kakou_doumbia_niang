@@ -113,7 +113,10 @@ PIED = f'''<section class="cta">
   </div>
 </footer>
 <a class="haut-de-page" href="#contenu" aria-label="Revenir en haut">↑</a>
-<script src="menu.js"></script>'''
+<script src="menu.js"></script>
+<!-- Statistiques de visite Vercel Web Analytics (sans cookie). Ne fonctionne qu'une fois le site en ligne sur Vercel. -->
+<script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script>
+<script defer src="/_vercel/insights/script.js"></script>'''
 
 def page(fichier, titre, description, corps):
     html = f'''<!DOCTYPE html>
